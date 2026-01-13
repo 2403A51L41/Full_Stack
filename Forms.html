@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Forms Example</title>
+</head>
+<body>
+
+    <h1>Student Registration Form</h1>
+
+    <form>
+
+        <!-- Text, Email, Password -->
+        <label>Student Name:</label><br>
+        <input type="text" name="name" required><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email" required><br><br>
+
+        <label>Password:</label><br>
+        <input type="password" name="password" required><br><br>
+
+        <!-- Min and Max Attribute -->
+        <label>Age:</label><br>
+        <input type="number" name="age" min="18" max="30" required><br><br>
+
+        <!-- Radio Buttons -->
+        <label>Gender:</label><br>
+        <input type="radio" name="gender" value="male" required> Male<br>
+        <input type="radio" name="gender" value="female"> Female<br>
+        <input type="radio" name="gender" value="other"> Other<br><br>
+
+        <!-- Checkboxes -->
+        <label>Skills:</label><br>
+        <input type="checkbox" name="skills" value="c"> C Programming<br>
+        <input type="checkbox" name="skills" value="python"> Python<br>
+        <input type="checkbox" name="skills" value="html"> HTML<br><br>
+
+        <!-- Dropdown List -->
+        <label>Course:</label><br>
+        <select name="course" required>
+            <option value="">--Select Course--</option>
+            <option value="cse">Computer Science</option>
+            <option value="ece">Electronics</option>
+            <option value="mech">Mechanical</option>
+        </select><br><br>
+
+        <!-- Text Area -->
+        <h2>Feedback Form</h2>
+        <label>Your Feedback:</label><br>
+        <textarea rows="4" cols="40" required></textarea><br><br>
+
+        <!-- Rating (Range Input) -->
+        <label>Rating:</label><br>
+        <input type="range" min="1" max="5"><br><br>
+
+        <!-- Buttons -->
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+
+    </form>
+
+</body>
+</html>

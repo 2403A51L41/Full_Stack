@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Accessible Webpage Example</title>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Accessible Webpage</h1>
+
+        <!-- Accessible Navigation -->
+        <nav aria-label="Main Navigation">
+            <ul>
+                <li><a href="#home" tabindex="1">Home</a></li>
+                <li><a href="#about" tabindex="2">About</a></li>
+                <li><a href="#contact" tabindex="3">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Section -->
+    <section id="home">
+        <h2>Student Registration</h2>
+
+        <!-- Proper use of label with inputs -->
+        <form>
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name" required><br><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <input type="submit" value="Submit">
+        </form>
+    </section>
+
+    <!-- Aside Section -->
+    <aside>
+        <h3>Note</h3>
+        <p>All fields are mandatory.</p>
+    </aside>
+
+    <!-- Image with Alt Attribute -->
+    <section id="about">
+        <h2>Image Example</h2>
+        <img src="college.jpg" alt="Front view of XYZ Engineering College campus" width="300">
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <p>Contact: info@example.com</p>
+        <p>&copy; 2026 Accessible Web Design</p>
+    </footer>
+
+</body>
+</html>
